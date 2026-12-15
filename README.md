@@ -1,28 +1,12 @@
-# Anirudh
+<img src="interstellar-5555.jpg" align="right" width="200" alt="" />
 
-**AI applications · Desktop tools · Experiments**
+### Sai Anirudh
 
-I try to make stuff and keep learning about new stuff
+I build AI applications and desktop tools. Looking for AI/ML engineering internships.
+
+[aniyow07.github.io](https://aniyow07.github.io/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,rust,cpp,pytorch,tauri,sqlite&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=python,rust,cpp,pytorch,tauri,sqlite&amp;theme=light" alt="Python, Rust, C++, PyTorch, Tauri, SQLite" width="240" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=aniyow07&amp;hide_rank=true&amp;hide_border=true&amp;hide_title=true&amp;theme=github_dark&amp;bg_color=00000000&amp;disable_animations=true" />
+  <img alt="GitHub stats for aniyow07" src="https://github-stats-extended.vercel.app/api?username=aniyow07&amp;hide_rank=true&amp;hide_border=true&amp;hide_title=true&amp;theme=default&amp;bg_color=00000000&amp;disable_animations=true" width="380" />
 </picture>
-
-## GitHub at a glance
-
-<a href="https://github.com/aniyow07">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=aniyow07&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;hide_border=true" />
-    <img alt="Anirudh's public GitHub stats: stars, commits, pull requests, issues, and contributions" src="https://github-stats-extended.vercel.app/api?username=aniyow07&amp;show_icons=true&amp;hide_rank=true&amp;theme=default&amp;hide_border=true" width="460" />
-  </picture>
-</a>
-
-<a href="https://github.com/aniyow07?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=aniyow07&amp;layout=compact&amp;langs_count=8&amp;hide=typescript&amp;theme=github_dark&amp;hide_border=true" />
-    <img alt="Language breakdown across my public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aniyow07&amp;layout=compact&amp;langs_count=8&amp;hide=typescript&amp;theme=default&amp;hide_border=true" width="360" />
-  </picture>
-</a>
-
-<sub>Language stats reflect public repository code, not proficiency. Cards cover this account;</sub>

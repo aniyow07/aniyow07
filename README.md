@@ -2,8 +2,8 @@
 
 ### Sai Anirudh
 
-I build AI applications and desktop tools. Looking for AI/ML engineering internships.
 
+Portfolio
 [aniyow07.github.io](https://aniyow07.github.io/)
 
 <picture>
